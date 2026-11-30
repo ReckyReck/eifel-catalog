@@ -1,7 +1,7 @@
 {
   "id": "reckys-big",
   "name": "Recky's BIG",
-  "tagline": "U47-style tube and transformer stage for modern condenser microphones",
+  "tagline": "Vintage tube and transformer stage for modern condenser microphones",
   "category": "Saturation",
   "image": "plugins/reckys-big/faceplate.png",
   "formats": { "macos": ["au", "vst3"], "windows": ["vst3"] },

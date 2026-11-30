@@ -1,0 +1,25 @@
+{
+  "id": "reckys-80strick",
+  "name": "Recky's 80sTrick",
+  "tagline": "The 1980s studio trick: a low sine tone on every kick or snare hit",
+  "category": "Drums",
+  "image": "plugins/reckys-80strick/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys 80sTrick.component",
+    "vst3": "Reckys 80sTrick.vst3"
+  },
+  "bundleId": "com.mystudio.reckys80strick",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
