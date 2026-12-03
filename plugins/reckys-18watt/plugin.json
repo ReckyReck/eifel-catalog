@@ -1,0 +1,25 @@
+{
+  "id": "reckys-18watt",
+  "name": "Recky's 18WATT",
+  "tagline": "Three valve guitar amps: modelled speakers, a movable close mic and a room mic",
+  "category": "Amps",
+  "image": "plugins/reckys-18watt/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys 18WATT.component",
+    "vst3": "Reckys 18WATT.vst3"
+  },
+  "bundleId": "com.mystudio.reckys18watt",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
