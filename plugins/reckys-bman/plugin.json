@@ -1,0 +1,25 @@
+{
+  "id": "reckys-bman",
+  "name": "Recky's B-Man",
+  "tagline": "Two valve bass amps on a closed 1x15, with three movable mics and a DI",
+  "category": "Amps",
+  "image": "plugins/reckys-bman/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys B-Man.component",
+    "vst3": "Reckys B-Man.vst3"
+  },
+  "bundleId": "com.mystudio.reckysbman",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
