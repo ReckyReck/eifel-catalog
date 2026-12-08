@@ -1,0 +1,25 @@
+{
+  "id": "reckys-depth",
+  "name": "Recky's Depth",
+  "tagline": "1979 studio spatial chorus: two antiphase bucket brigades, four DEPTH modes",
+  "category": "Modulation",
+  "image": "plugins/reckys-depth/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys Depth.component",
+    "vst3": "Reckys Depth.vst3"
+  },
+  "bundleId": "com.mystudio.reckysdepth",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
