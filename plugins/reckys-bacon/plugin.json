@@ -1,0 +1,25 @@
+{
+  "id": "reckys-bacon",
+  "name": "Recky's Bacon",
+  "tagline": "A 5-watt battery transistor amp and a 2-watt tube amp in one case, close-miked",
+  "category": "Amps",
+  "image": "plugins/reckys-bacon/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys Bacon.component",
+    "vst3": "Reckys Bacon.vst3"
+  },
+  "bundleId": "com.mystudio.reckysbacon",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
