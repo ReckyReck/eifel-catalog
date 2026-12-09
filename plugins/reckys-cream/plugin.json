@@ -1,0 +1,25 @@
+{
+  "id": "reckys-cream",
+  "name": "Recky's Cream",
+  "tagline": "A pair of 1970s console limiter / compressors with transformers, for buses",
+  "category": "Dynamics",
+  "image": "plugins/reckys-cream/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys Cream.component",
+    "vst3": "Reckys Cream.vst3"
+  },
+  "bundleId": "com.mystudio.reckyscream",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
