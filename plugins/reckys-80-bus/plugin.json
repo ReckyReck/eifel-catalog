@@ -1,0 +1,25 @@
+{
+  "id": "reckys-80-bus",
+  "name": "Recky's 80 Bus",
+  "tagline": "1970s console mix bus amp and its transformers, with a 2254 limiter, EQ and tape",
+  "category": "Saturation",
+  "image": "plugins/reckys-80-bus/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys 80 Bus.component",
+    "vst3": "Reckys 80 Bus.vst3"
+  },
+  "bundleId": "com.mystudio.reckys80bus",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
