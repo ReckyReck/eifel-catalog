@@ -1,0 +1,25 @@
+{
+  "id": "reckys-opto",
+  "name": "Recky's Opto",
+  "tagline": "Two optical leveling amplifiers, valve and solid state, modelled from schematics",
+  "category": "Dynamics",
+  "image": "plugins/reckys-opto/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys Opto.component",
+    "vst3": "Reckys Opto.vst3"
+  },
+  "bundleId": "com.mystudio.reckysopto",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
