@@ -1,0 +1,25 @@
+{
+  "id": "reckys-clean",
+  "name": "Recky's Clean",
+  "tagline": "Cleans up vocals: pops, breaths, room, bleed and sibilants - the voice stays",
+  "category": "Restoration",
+  "image": "plugins/reckys-clean/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys Clean.component",
+    "vst3": "Reckys Clean.vst3"
+  },
+  "bundleId": "com.mystudio.reckysclean",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
