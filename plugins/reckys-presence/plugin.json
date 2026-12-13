@@ -1,0 +1,25 @@
+{
+  "id": "reckys-presence",
+  "name": "Recky's Presence",
+  "tagline": "1960s broadcast EQ cassettes with transistors, or the valve era's EQ chain",
+  "category": "EQ",
+  "image": "plugins/reckys-presence/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys Presence.component",
+    "vst3": "Reckys Presence.vst3"
+  },
+  "bundleId": "com.mystudio.reckyspresence",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
