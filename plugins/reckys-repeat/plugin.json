@@ -1,0 +1,25 @@
+{
+  "id": "reckys-repeat",
+  "name": "Recky's Repeat",
+  "tagline": "Two 1980s 12-bit rack delays: compander, ping-pong, hold and the units' own hiss",
+  "category": "Delay",
+  "image": "plugins/reckys-repeat/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys Repeat.component",
+    "vst3": "Reckys Repeat.vst3"
+  },
+  "bundleId": "com.mystudio.reckysrepeat",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
