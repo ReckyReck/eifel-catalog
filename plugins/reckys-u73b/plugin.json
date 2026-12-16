@@ -1,0 +1,25 @@
+{
+  "id": "reckys-u73b",
+  "name": "Recky's U73b",
+  "tagline": "A 1960s broadcast valve limiter with its VARICOM programme-release add-on",
+  "category": "Dynamics",
+  "image": "plugins/reckys-u73b/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys U73b.component",
+    "vst3": "Reckys U73b.vst3"
+  },
+  "bundleId": "com.mystudio.reckysu73b",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
