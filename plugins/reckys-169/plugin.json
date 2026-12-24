@@ -1,0 +1,25 @@
+{
+  "id": "reckys-169",
+  "name": "Recky's 169",
+  "tagline": "1970s mixing-console strip with three-band EQ, and a four-band mastering version",
+  "category": "EQ",
+  "image": "plugins/reckys-169/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys 169.component",
+    "vst3": "Reckys 169.vst3"
+  },
+  "bundleId": "com.mystudio.reckys169",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
