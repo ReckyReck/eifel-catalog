@@ -1,0 +1,25 @@
+{
+  "id": "reckys-169-limiter",
+  "name": "Recky's 169 LIMITER",
+  "tagline": "1970s mixing-console master limiter that is also a compressor, 2:1 to LIMIT",
+  "category": "Dynamics",
+  "image": "plugins/reckys-169-limiter/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys 169 LIMITER.component",
+    "vst3": "Reckys 169 LIMITER.vst3"
+  },
+  "bundleId": "com.mystudio.reckys169limiter",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
