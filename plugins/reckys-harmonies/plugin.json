@@ -1,0 +1,25 @@
+{
+  "id": "reckys-harmonies",
+  "name": "Recky's Harmonies",
+  "tagline": "Backing voices from your lead vocal, in key: harmonies, doubles and whispers",
+  "category": "Vocals",
+  "image": "plugins/reckys-harmonies/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys Harmonies.component",
+    "vst3": "Reckys Harmonies.vst3"
+  },
+  "bundleId": "com.mystudio.reckysharmonies",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
