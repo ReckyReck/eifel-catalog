@@ -1,0 +1,25 @@
+{
+  "id": "reckys-ex",
+  "name": "Recky's EX",
+  "tagline": "1970s British limiter / compressor / expander module, built from its circuit",
+  "category": "Dynamics",
+  "image": "plugins/reckys-ex/faceplate.png",
+  "formats": {
+    "macos": [
+      "au",
+      "vst3"
+    ],
+    "windows": [
+      "vst3"
+    ]
+  },
+  "bundleNames": {
+    "au": "Reckys EX.component",
+    "vst3": "Reckys EX.vst3"
+  },
+  "bundleId": "com.mystudio.reckysex",
+  "minOS": {
+    "macos": "13.0",
+    "windows": "10"
+  }
+}
